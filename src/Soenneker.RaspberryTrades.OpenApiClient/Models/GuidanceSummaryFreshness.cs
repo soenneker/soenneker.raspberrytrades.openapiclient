@@ -109,7 +109,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("latestGuidanceFilingDate", LatestGuidanceFilingDate);
             writer.WriteStringValue("newestFilingAnalyzed", NewestFilingAnalyzed);
             writer.WriteStringValue("note", Note);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceSummaryFreshnessStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceSummaryFreshnessStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

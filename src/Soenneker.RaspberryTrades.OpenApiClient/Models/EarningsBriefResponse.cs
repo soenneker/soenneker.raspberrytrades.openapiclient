@@ -263,7 +263,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("summary", Summary);
             writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseSurprisesItem>("surprises", Surprises);
             writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseTimelineItem>("timeline", Timeline);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseWindow>("window", Window);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseWindow>("window", Window);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

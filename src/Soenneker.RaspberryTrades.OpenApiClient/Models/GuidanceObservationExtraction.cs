@@ -87,7 +87,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDateTimeOffsetValue("extractedAt", ExtractedAt);
             writer.WriteStringValue("extractorVersion", ExtractorVersion);
             writer.WriteStringValue("promptVersion", PromptVersion);
-            writer.WriteIntValue("rejectedStatements", RejectedStatements);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("rejectedStatements", RejectedStatements);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

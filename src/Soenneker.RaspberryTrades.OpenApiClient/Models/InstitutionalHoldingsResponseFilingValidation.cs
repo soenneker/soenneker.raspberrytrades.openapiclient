@@ -59,7 +59,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("entryTotalMatches", EntryTotalMatches);
-            writer.WriteBoolValue("valueTotalMatches", ValueTotalMatches);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteBoolValue("valueTotalMatches", ValueTotalMatches);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -94,7 +94,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("metrics", Metrics);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialsResponseQueryPeriod>("period", Period);
             writer.WriteCollectionOfEnumValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialsResponseQueryStatementsItem>("statements", Statements);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialsResponseQueryView>("view", View);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialsResponseQueryView>("view", View);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

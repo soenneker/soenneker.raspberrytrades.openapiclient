@@ -185,7 +185,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialsResponseQuery>("query", Query);
             writer.WriteStringValue("requestedTicker", RequestedTicker);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.Provenance>("source", Source);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialStoreStats>("storeStats", StoreStats);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialStoreStats>("storeStats", StoreStats);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

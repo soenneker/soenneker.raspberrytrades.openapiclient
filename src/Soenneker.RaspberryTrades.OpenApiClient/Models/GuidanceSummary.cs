@@ -214,7 +214,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("qualitativeStatements", QualitativeStatements);
             writer.WriteDoubleValue("revisionBreadth", RevisionBreadth);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.LatestPerComparisonKeyAfterFiltersScope>("scope", Scope);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceSummarySignal>("signal", Signal);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceSummarySignal>("signal", Signal);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

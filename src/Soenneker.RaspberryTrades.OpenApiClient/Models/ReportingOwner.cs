@@ -143,7 +143,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("officerTitle", OfficerTitle);
             writer.WriteStringValue("otherText", OtherText);
-            writer.WriteCollectionOfPrimitiveValues<string>("roles", Roles);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteCollectionOfPrimitiveValues<string>("roles", Roles);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

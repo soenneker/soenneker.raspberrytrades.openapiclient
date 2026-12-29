@@ -136,7 +136,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialMetricDefinitionStatement>("statement", Statement);
             writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialMetricDefinitionTaxonomy>("taxonomy", Taxonomy);
-            writer.WriteStringValue("unit", Unit);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("unit", Unit);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

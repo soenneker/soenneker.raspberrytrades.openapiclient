@@ -263,7 +263,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteBoolValue("qualitative", Qualitative);
             writer.WriteDateValue("reportDate", ReportDate);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceObservationSource>("source", Source);
-            writer.WriteStringValue("unit", Unit);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("unit", Unit);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

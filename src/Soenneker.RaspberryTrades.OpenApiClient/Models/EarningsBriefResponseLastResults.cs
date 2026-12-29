@@ -131,7 +131,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseLastResultsReason>("reason", Reason);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseLastResultsSource>("source", Source);
             writer.WriteStringValue("sourceUrl", SourceUrl);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseLastResultsStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseLastResultsStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

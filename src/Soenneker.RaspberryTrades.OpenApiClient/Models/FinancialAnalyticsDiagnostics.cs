@@ -73,7 +73,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialAnalyticsDiagnosticsDebtPosition>("debtPosition", DebtPosition);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialAnalyticsDiagnosticsFreeCashFlow>("freeCashFlow", FreeCashFlow);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialAnalyticsDiagnosticsProfitability>("profitability", Profitability);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialAnalyticsDiagnosticsRevenueTrend>("revenueTrend", RevenueTrend);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialAnalyticsDiagnosticsRevenueTrend>("revenueTrend", RevenueTrend);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

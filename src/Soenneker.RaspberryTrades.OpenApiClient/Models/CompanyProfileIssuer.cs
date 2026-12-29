@@ -157,7 +157,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("legalName", LegalName);
             writer.WriteStringValue("sic", Sic);
             writer.WriteStringValue("sicDescription", SicDescription);
-            writer.WriteStringValue("stateOfIncorporation", StateOfIncorporation);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("stateOfIncorporation", StateOfIncorporation);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

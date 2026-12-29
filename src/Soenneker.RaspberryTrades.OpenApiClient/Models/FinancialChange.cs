@@ -172,7 +172,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDateValue("previousEnd", PreviousEnd);
             writer.WriteDoubleValue("previousValue", PreviousValue);
             writer.WriteStringValue("unit", Unit);
-            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -82,7 +82,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("lookaheadBusinessDays", LookaheadBusinessDays);
             writer.WriteDateValue("searchedThrough", SearchedThrough);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.NasdaqEarningsCalendarSource>("source", Source);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseNextResultsStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseNextResultsStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

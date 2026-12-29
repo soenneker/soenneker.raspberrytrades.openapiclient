@@ -66,7 +66,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.QuarterlyDerivationInput>("inputs", Inputs);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.QuarterlyPeriodDerivationMethod>("method", Method);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.QuarterlyPeriodDerivationMethod>("method", Method);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

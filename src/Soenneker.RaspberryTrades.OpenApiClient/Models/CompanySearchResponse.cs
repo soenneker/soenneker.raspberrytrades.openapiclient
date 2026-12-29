@@ -80,7 +80,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteIntValue("count", Count);
             writer.WriteStringValue("query", Query);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.CompanySummary>("results", Results);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.CompanySummary>("results", Results);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

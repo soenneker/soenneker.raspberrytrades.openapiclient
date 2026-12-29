@@ -116,7 +116,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("reason", Reason);
             writer.WriteIntValue("retryAfterSeconds", RetryAfterSeconds);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseGuidanceStatus>("status", Status);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseGuidanceSummary>("summary", Summary);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseGuidanceSummary>("summary", Summary);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

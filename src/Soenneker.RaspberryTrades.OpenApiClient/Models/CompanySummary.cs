@@ -136,7 +136,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("securityId", SecurityId);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.Provenance>("source", Source);
-            writer.WriteStringValue("ticker", Ticker);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("ticker", Ticker);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -109,7 +109,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDateTimeOffsetValue("reportedAt", ReportedAt);
             writer.WriteDateValue("session", Session);
             writer.WriteStringValue("sourceUrl", SourceUrl);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseReactionsReportsItemTiming>("timing", Timing);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseReactionsReportsItemTiming>("timing", Timing);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

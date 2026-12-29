@@ -206,7 +206,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("sourceRowCount", SourceRowCount);
             writer.WriteStringValue("titleOfClass", TitleOfClass);
             writer.WriteDoubleValue("valueUsd", ValueUsd);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalPositionVotingAuthority>("votingAuthority", VotingAuthority);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalPositionVotingAuthority>("votingAuthority", VotingAuthority);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

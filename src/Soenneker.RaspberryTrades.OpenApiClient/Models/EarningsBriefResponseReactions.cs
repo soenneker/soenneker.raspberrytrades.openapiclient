@@ -74,7 +74,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseReactionsReportsItem>("reports", Reports);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseReactionsSummary>("summary", Summary);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseReactionsSummary>("summary", Summary);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

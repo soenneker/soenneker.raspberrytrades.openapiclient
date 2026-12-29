@@ -66,7 +66,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteIntValue("availableInSubmission", AvailableInSubmission);
             writer.WriteIntValue("materialized", Materialized);
-            writer.WriteBoolValue("truncated", Truncated);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteBoolValue("truncated", Truncated);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

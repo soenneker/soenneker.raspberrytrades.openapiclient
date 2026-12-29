@@ -256,7 +256,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("tagPriority", TagPriority);
             writer.WriteStringValue("taxonomy", Taxonomy);
             writer.WriteStringValue("unit", Unit);
-            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

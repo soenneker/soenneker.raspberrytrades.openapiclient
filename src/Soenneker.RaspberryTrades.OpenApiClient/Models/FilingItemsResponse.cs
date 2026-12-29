@@ -164,7 +164,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FilingItemsQuality>("quality", Quality);
             writer.WriteCollectionOfPrimitiveValues<string>("requestedItems", RequestedItems);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FilingItemsResponseSchemaVersion>("schemaVersion", SchemaVersion);
-            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

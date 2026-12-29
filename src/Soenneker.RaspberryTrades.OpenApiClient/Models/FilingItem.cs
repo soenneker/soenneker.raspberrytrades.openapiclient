@@ -115,7 +115,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("startOffset", StartOffset);
             writer.WriteStringValue("text", Text);
             writer.WriteStringValue("title", Title);
-            writer.WriteIntValue("wordCount", WordCount);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("wordCount", WordCount);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

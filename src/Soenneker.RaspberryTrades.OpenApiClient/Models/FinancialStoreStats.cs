@@ -129,7 +129,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("rawObservationCount", RawObservationCount);
             writer.WriteStringValue("reportingCurrency", ReportingCurrency);
             writer.WriteCollectionOfPrimitiveValues<string>("sourceTaxonomies", SourceTaxonomies);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialStoreStatsTaxonomyTagCountsProperty>("taxonomyTagCounts", TaxonomyTagCounts);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialStoreStatsTaxonomyTagCountsProperty>("taxonomyTagCounts", TaxonomyTagCounts);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -105,7 +105,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDoubleValue("fromYearHighPct", FromYearHighPct);
             writer.WriteDoubleValue("sinceLastReportPct", SinceLastReportPct);
             writer.WriteDoubleValue("sp500TwentyDayPct", Sp500TwentyDayPct);
-            writer.WriteDoubleValue("twentyDayPct", TwentyDayPct);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("twentyDayPct", TwentyDayPct);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

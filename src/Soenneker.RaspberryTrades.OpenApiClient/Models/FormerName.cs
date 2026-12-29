@@ -74,7 +74,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateValue("from", From);
             writer.WriteStringValue("name", Name);
-            writer.WriteDateValue("to", To);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDateValue("to", To);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

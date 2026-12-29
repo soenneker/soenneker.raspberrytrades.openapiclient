@@ -108,7 +108,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("period", Period);
             writer.WriteDoubleValue("revisionBreadth", RevisionBreadth);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceSummaryPeriodSignalsItemSignal>("signal", Signal);
-            writer.WriteIntValue("statementsAnalyzed", StatementsAnalyzed);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("statementsAnalyzed", StatementsAnalyzed);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

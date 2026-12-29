@@ -101,7 +101,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("filingDetailUrl", FilingDetailUrl);
             writer.WriteStringValue("filingIndexUrl", FilingIndexUrl);
             writer.WriteDateTimeOffsetValue("retrievedAt", RetrievedAt);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.SecFiledExhibitSource>("source", Source);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.SecFiledExhibitSource>("source", Source);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

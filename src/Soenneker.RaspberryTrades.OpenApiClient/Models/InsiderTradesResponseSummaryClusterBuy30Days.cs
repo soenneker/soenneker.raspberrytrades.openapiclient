@@ -87,7 +87,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("distinctBuyers", DistinctBuyers);
             writer.WriteIntValue("insiderBuyers", InsiderBuyers);
             writer.WriteCollectionOfPrimitiveValues<string>("ownerKeys", OwnerKeys);
-            writer.WriteIntValue("tenPercentBuyers", TenPercentBuyers);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("tenPercentBuyers", TenPercentBuyers);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -88,7 +88,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDateValue("date", Date);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseTimelineItemKind>("kind", Kind);
             writer.WriteStringValue("sourceUrl", SourceUrl);
-            writer.WriteStringValue("text", Text);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("text", Text);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

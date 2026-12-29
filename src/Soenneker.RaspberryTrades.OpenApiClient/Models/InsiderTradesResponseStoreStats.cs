@@ -80,7 +80,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("filingCount", FilingCount);
             writer.WriteIntValue("supersededAmendmentDuplicates", SupersededAmendmentDuplicates);
             writer.WriteIntValue("transactionCount", TransactionCount);
-            writer.WriteIntValue("voluntaryMarketTrades", VoluntaryMarketTrades);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("voluntaryMarketTrades", VoluntaryMarketTrades);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

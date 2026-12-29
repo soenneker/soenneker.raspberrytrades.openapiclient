@@ -98,7 +98,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("ownerKeys", OwnerKeys);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderActivitySummaryLargestPricedTrade3MonthsSignal>("signal", Signal);
             writer.WriteDateValue("transactionDate", TransactionDate);
-            writer.WriteStringValue("transactionId", TransactionId);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("transactionId", TransactionId);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

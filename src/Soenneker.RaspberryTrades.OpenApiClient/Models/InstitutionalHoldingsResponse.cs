@@ -136,7 +136,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalHoldingsResponseManager>("manager", Manager);
             writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalPosition>("positions", Positions);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalHoldingsResponseQuery>("query", Query);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalHoldingsResponseStoreStats>("storeStats", StoreStats);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalHoldingsResponseStoreStats>("storeStats", StoreStats);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

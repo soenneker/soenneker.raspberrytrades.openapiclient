@@ -80,7 +80,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("distinctSellers", DistinctSellers);
             writer.WriteDoubleValue("netOpenMarketValue", NetOpenMarketValue);
             writer.WriteDoubleValue("purchaseValue", PurchaseValue);
-            writer.WriteDoubleValue("saleValue", SaleValue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("saleValue", SaleValue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

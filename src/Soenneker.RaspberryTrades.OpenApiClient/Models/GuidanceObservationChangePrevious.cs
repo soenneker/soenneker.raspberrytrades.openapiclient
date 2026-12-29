@@ -90,7 +90,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDateValue("filingDate", FilingDate);
             writer.WriteDoubleValue("high", High);
             writer.WriteDoubleValue("low", Low);
-            writer.WriteDoubleValue("midpoint", Midpoint);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("midpoint", Midpoint);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

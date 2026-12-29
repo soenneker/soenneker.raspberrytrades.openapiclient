@@ -116,7 +116,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("statements", Statements);
             writer.WriteIntValue("unknown", Unknown);
             writer.WriteIntValue("unreadExhibits", UnreadExhibits);
-            writer.WriteIntValue("withdrawn", Withdrawn);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("withdrawn", Withdrawn);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

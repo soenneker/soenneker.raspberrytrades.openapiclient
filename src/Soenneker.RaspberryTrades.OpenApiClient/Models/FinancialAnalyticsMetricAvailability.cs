@@ -94,7 +94,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("available", Available);
             writer.WriteCollectionOfPrimitiveValues<string>("expected", Expected);
             writer.WriteCollectionOfPrimitiveValues<string>("missing", Missing);
-            writer.WriteDoubleValue("ratio", Ratio);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("ratio", Ratio);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

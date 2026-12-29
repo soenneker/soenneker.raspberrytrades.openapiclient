@@ -158,7 +158,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("primaryDocDescription", PrimaryDocDescription);
             writer.WriteStringValue("primaryDocument", PrimaryDocument);
             writer.WriteDateValue("reportDate", ReportDate);
-            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

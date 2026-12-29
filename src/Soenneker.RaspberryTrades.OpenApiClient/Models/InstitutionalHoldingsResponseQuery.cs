@@ -94,7 +94,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("cusips", Cusips);
             writer.WriteIntValue("limit", Limit);
             writer.WriteDoubleValue("minValueUsd", MinValueUsd);
-            writer.WriteBoolValue("raw", Raw);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteBoolValue("raw", Raw);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

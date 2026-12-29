@@ -115,7 +115,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderMomentumWindow>("previous", Previous);
             writer.WriteDoubleValue("purchaseValueChange", PurchaseValueChange);
             writer.WriteDoubleValue("saleValueChange", SaleValueChange);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderMomentumSummarySignal>("signal", Signal);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderMomentumSummarySignal>("signal", Signal);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

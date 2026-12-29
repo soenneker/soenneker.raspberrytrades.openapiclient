@@ -137,7 +137,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseSentimentLatest>("latest", Latest);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseSentimentMethod>("method", Method);
             writer.WriteStringValue("reason", Reason);
-            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseSentimentStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseSentimentStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

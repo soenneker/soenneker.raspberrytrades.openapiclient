@@ -73,7 +73,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("anchorCount", AnchorCount);
             writer.WriteIntValue("candidateHeadings", CandidateHeadings);
             writer.WriteBoolValue("completeEnough", CompleteEnough);
-            writer.WriteIntValue("itemCount", ItemCount);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("itemCount", ItemCount);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

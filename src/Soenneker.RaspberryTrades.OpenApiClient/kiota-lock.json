@@ -2,7 +2,7 @@
   "descriptionHash": "62C676BE485FA336CD22864FBF3E941CB413CA8D5F88BF74DFF9188466CF0CD1565F9BCE17896795C28C304FDD4A20B351FED33D3FC0AF4741300442C47B0DF7",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "RaspberryTradesOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.RaspberryTrades.OpenApiClient",

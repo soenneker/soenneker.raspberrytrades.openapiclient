@@ -73,7 +73,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDateTimeOffsetValue("retrievedAt", RetrievedAt);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.ProvenanceSource>("source", Source);
-            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

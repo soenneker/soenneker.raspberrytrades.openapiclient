@@ -151,7 +151,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("limitations", Limitations);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialAnalyticsMetricAvailability>("metricAvailability", MetricAvailability);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialAnalyticsPeriod>("period", Period);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialRatio>("ratios", Ratios);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialRatio>("ratios", Ratios);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

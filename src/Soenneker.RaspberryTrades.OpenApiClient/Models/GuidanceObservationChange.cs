@@ -94,7 +94,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDoubleValue("deltaPercent", DeltaPercent);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceObservationChangeDirection>("direction", Direction);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceObservationChangeMethod>("method", Method);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceObservationChangePrevious>("previous", Previous);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.GuidanceObservationChangePrevious>("previous", Previous);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

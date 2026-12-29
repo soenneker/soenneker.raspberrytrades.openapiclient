@@ -382,7 +382,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDateValue("transactionDate", TransactionDate);
             writer.WriteStringValue("transactionId", TransactionId);
             writer.WriteDoubleValue("valueOwnedFollowing", ValueOwnedFollowing);
-            writer.WriteBoolValue("voluntaryMarketTrade", VoluntaryMarketTrade);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteBoolValue("voluntaryMarketTrade", VoluntaryMarketTrade);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

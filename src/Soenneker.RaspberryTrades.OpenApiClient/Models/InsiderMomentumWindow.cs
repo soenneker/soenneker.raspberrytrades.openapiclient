@@ -116,7 +116,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDoubleValue("purchaseValue", PurchaseValue);
             writer.WriteDoubleValue("saleValue", SaleValue);
             writer.WriteDateValue("to", To);
-            writer.WriteDoubleValue("valueCoverageRatio", ValueCoverageRatio);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("valueCoverageRatio", ValueCoverageRatio);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

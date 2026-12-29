@@ -123,7 +123,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDoubleValue("shares", Shares);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseInsidersTradesItemSide>("side", Side);
             writer.WriteStringValue("sourceUrl", SourceUrl);
-            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

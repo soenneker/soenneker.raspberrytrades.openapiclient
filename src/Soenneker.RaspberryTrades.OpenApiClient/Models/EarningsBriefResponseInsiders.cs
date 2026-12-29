@@ -109,7 +109,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteBoolValue("stale", Stale);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseInsidersStatus>("status", Status);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseInsidersSummary>("summary", Summary);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseInsidersTradesItem>("trades", Trades);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.RaspberryTrades.OpenApiClient.Models.EarningsBriefResponseInsidersTradesItem>("trades", Trades);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

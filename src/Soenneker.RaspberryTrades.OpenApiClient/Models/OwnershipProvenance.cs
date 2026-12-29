@@ -87,7 +87,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("filingDetailUrl", FilingDetailUrl);
             writer.WriteDateTimeOffsetValue("retrievedAt", RetrievedAt);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.SecOwnershipXmlSource>("source", Source);
-            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("sourceUrl", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

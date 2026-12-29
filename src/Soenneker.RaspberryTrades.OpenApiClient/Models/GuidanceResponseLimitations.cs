@@ -81,7 +81,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("includesAnalystConsensus", IncludesAnalystConsensus);
             writer.WriteBoolValue("includesUnfiledCallTranscript", IncludesUnfiledCallTranscript);
-            writer.WriteStringValue("sourceScope", SourceScope);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("sourceScope", SourceScope);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

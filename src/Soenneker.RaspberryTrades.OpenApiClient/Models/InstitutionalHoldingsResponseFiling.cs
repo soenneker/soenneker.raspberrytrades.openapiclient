@@ -144,7 +144,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDoubleValue("reportedEntryTotal", ReportedEntryTotal);
             writer.WriteDoubleValue("reportedValueTotalUsd", ReportedValueTotalUsd);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalHoldingsResponseFilingSource>("source", Source);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalHoldingsResponseFilingValidation>("validation", Validation);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InstitutionalHoldingsResponseFilingValidation>("validation", Validation);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

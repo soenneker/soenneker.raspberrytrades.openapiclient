@@ -151,7 +151,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("note", Note);
             writer.WriteIntValue("quarterlyPeriods", QuarterlyPeriods);
             writer.WriteCollectionOfPrimitiveValues<string>("reportedTaxonomies", ReportedTaxonomies);
-            writer.WriteStringValue("reportingCurrency", ReportingCurrency);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("reportingCurrency", ReportingCurrency);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

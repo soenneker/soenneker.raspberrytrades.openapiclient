@@ -80,7 +80,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDoubleValue("riskBudgetUsd", RiskBudgetUsd);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.PostApiV1TradeCheckRequestPlanSide>("side", Side);
             writer.WriteDoubleValue("stopUsd", StopUsd);
-            writer.WriteDoubleValue("stressExitUsd", StressExitUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("stressExitUsd", StressExitUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

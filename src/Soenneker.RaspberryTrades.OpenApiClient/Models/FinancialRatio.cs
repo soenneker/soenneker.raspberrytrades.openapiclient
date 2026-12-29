@@ -123,7 +123,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteStringValue("label", Label);
             writer.WriteStringValue("metric", Metric);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.FinancialRatioUnit>("unit", Unit);
-            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("value", Value);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

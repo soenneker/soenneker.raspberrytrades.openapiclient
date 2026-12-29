@@ -94,7 +94,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteDoubleValue("eps", Eps);
             writer.WriteStringValue("fiscalQuarter", FiscalQuarter);
             writer.WriteStringValue("reported", Reported);
-            writer.WriteDoubleValue("surprisePct", SurprisePct);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("surprisePct", SurprisePct);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

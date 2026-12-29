@@ -130,7 +130,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("executivePurchases12Months", ExecutivePurchases12Months);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderMomentumSummary>("momentum3Months", Momentum3Months);
             writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderSummaryWindow>("threeMonths", ThreeMonths);
-            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderSummaryWindow>("twelveMonths", TwelveMonths);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderSummaryWindow>("twelveMonths", TwelveMonths);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

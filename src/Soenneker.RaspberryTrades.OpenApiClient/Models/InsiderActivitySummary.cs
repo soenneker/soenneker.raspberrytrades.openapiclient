@@ -116,7 +116,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("pricedTrades3Months", PricedTrades3Months);
             writer.WriteEnumValue<global::Soenneker.RaspberryTrades.OpenApiClient.Models.InsiderActivitySummarySignal>("signal", Signal);
             writer.WriteIntValue("unpricedTrades3Months", UnpricedTrades3Months);
-            writer.WriteDoubleValue("valueCoverageRatio", ValueCoverageRatio);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("valueCoverageRatio", ValueCoverageRatio);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

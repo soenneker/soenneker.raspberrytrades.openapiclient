@@ -103,7 +103,7 @@ namespace Soenneker.RaspberryTrades.OpenApiClient.Models
             writer.WriteIntValue("gapsHeld", GapsHeld);
             writer.WriteIntValue("reports", Reports);
             writer.WriteDoubleValue("typicalMovePct", TypicalMovePct);
-            writer.WriteIntValue("upDays", UpDays);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("upDays", UpDays);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }
